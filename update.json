@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "5.1",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.1/VFX-EJ-V5.1.apk",
-  "sha256": "1ebab62affdb3e903c61f954957765ce7b00446ced3ca04783f4208b568d5820",
-  "notes": "V5.1 - Realistic Moon Phase FX"
+  "versionCode": 52,
+  "versionName": "5.2",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.2/VFX-EJ-V5.2.apk",
+  "sha256": "396de6c610889373d6031ac8035311b55a6ebc0acc5b63c4a5af08f16268301c",
+  "notes": "V5.2 - Moon Position and Size Fix"
 }
