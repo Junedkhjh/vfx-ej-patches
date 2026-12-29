@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "4.3",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.3/VFX-EJ-V4.3.apk",
-  "sha256": "15e0110a8bd0ab09958f248c5e21e2c61effa09709a684ac7f6907ddeb4e4d05",
-  "notes": "V4.3 Studio Edition - Premium UI, avatar, live previews and cinematic snowfall"
+  "versionCode": 44,
+  "versionName": "4.4",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.4/VFX-EJ-V4.4.apk",
+  "sha256": "4df55249c67834393e05fcb2840e772864d021fc4eea289d34886b9287af5bb7",
+  "notes": "V4.4 - Premium updater and permanent signing fix"
 }
