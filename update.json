@@ -1,0 +1,7 @@
+{
+  "versionCode": 42,
+  "versionName": "4.2",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.2/VFX-EJ-V4.2.apk",
+  "sha256": "14143fc51c3186eb39c9cea3646a744d9aee1e15a8c2d02e4aa1269673c780db",
+  "notes": "V4.2 - In-app updater and permanent signing"
+}
