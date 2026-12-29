@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "4.6",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.6/VFX-EJ-V4.6.apk",
-  "sha256": "6f9a19951c69b698cb4a95b48da976ff626d4808959b509e5777ef3b8ad1ba5b",
-  "notes": "V4.6 - Depth Studio and Cinematic Animations"
+  "versionCode": 47,
+  "versionName": "4.7",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.7/VFX-EJ-V4.7.apk",
+  "sha256": "2d0da13bf944d80ce6643e4224c6fa3aa1e5f6743d66908fe044430182a52284",
+  "notes": "V4.7 - Cinematic Polish and Refined Depth FX"
 }
