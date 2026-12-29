@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "4.7",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.7/VFX-EJ-V4.7.apk",
-  "sha256": "2d0da13bf944d80ce6643e4224c6fa3aa1e5f6743d66908fe044430182a52284",
-  "notes": "V4.7 - Cinematic Polish and Refined Depth FX"
+  "versionCode": 48,
+  "versionName": "4.8",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.8/VFX-EJ-V4.8.apk",
+  "sha256": "d88e6cf7afcb308644c66f0daa757fcfa5091cc11e5ef052b1082a54c63bfeef",
+  "notes": "V4.8 - Spatial 3D Engine and Automatic Updates"
 }
