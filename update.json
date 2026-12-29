@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "5.2",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.2/VFX-EJ-V5.2.apk",
-  "sha256": "396de6c610889373d6031ac8035311b55a6ebc0acc5b63c4a5af08f16268301c",
-  "notes": "V5.2 - Moon Position and Size Fix"
+  "versionCode": 53,
+  "versionName": "5.3",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.3/VFX-EJ-V5.3.apk",
+  "sha256": "bfb2acfcc772635c7d61e8224520225ab35a5990cf713bdf77411cc1bc368f50",
+  "notes": "V5.3 - Tulip Bloom and Swan Motion"
 }
