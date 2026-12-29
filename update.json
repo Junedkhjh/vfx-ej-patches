@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "5.0",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.0/VFX-EJ-V5.0.apk",
-  "sha256": "a5041d38de796fb83c51bb3fc357535a7331af6de073b4186df13b861cec6fae",
-  "notes": "V5.0 - Classic FX Refinement"
+  "versionCode": 51,
+  "versionName": "5.1",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.1/VFX-EJ-V5.1.apk",
+  "sha256": "1ebab62affdb3e903c61f954957765ce7b00446ced3ca04783f4208b568d5820",
+  "notes": "V5.1 - Realistic Moon Phase FX"
 }
