@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "minAppVersion": 41,
+  "durationMs": 10000,
+  "swanScale": 1,
+  "featherSpeed": 1,
+  "particleSpeed": 1,
+  "artwork": {}
+}
