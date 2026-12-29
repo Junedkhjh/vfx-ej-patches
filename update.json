@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "4.5",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.5/VFX-EJ-V4.5.apk",
-  "sha256": "b29ab7065a068bc8677ae902fafbfa494011625be16a445aac199c90d55ceca3",
-  "notes": "V4.5 - 3D Cinematic Motion UI"
+  "versionCode": 46,
+  "versionName": "4.6",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.6/VFX-EJ-V4.6.apk",
+  "sha256": "6f9a19951c69b698cb4a95b48da976ff626d4808959b509e5777ef3b8ad1ba5b",
+  "notes": "V4.6 - Depth Studio and Cinematic Animations"
 }
