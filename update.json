@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "4.4",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.4/VFX-EJ-V4.4.apk",
-  "sha256": "4df55249c67834393e05fcb2840e772864d021fc4eea289d34886b9287af5bb7",
-  "notes": "V4.4 - Premium updater and permanent signing fix"
+  "versionCode": 45,
+  "versionName": "4.5",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v4.5/VFX-EJ-V4.5.apk",
+  "sha256": "b29ab7065a068bc8677ae902fafbfa494011625be16a445aac199c90d55ceca3",
+  "notes": "V4.5 - 3D Cinematic Motion UI"
 }
