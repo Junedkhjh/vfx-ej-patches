@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "5.6",
-  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.6/VFX-EJ-V5.6.apk",
-  "sha256": "3e8a8f4c69bd1881692436e0c8a03925237376dd3ce430aa91e51dc8f2cec57f",
-  "notes": "V5.6 - Refined Dual Swan 30FPS"
+  "versionCode": 57,
+  "versionName": "5.7",
+  "apkUrl": "https://github.com/Junedkhjh/vfx-ej-patches/releases/download/v5.7/VFX-EJ-V5.7.apk",
+  "sha256": "eafdbf40d75853184c6059f8a5e5f6fbdb3373484977fe74038060ee5fd0a800",
+  "notes": "V5.7 - Emoji Diagnostics and Connection Help"
 }
